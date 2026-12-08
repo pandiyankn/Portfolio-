@@ -1,0 +1,81 @@
+%PDF-1.4
+1 0 obj << /Type /Catalog /Pages 2 0 R >> endobj
+2 0 obj << /Type /Pages /Kids [3 0 R] /Count 1 >> endobj
+3 0 obj << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R >> endobj
+4 0 obj << /Type /Font /Subtype /Type1 /BaseFont /Helvetica >> endobj
+5 0 obj << /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >> endobj
+6 0 obj << /Length 5201 >> stream
+BT /F2 18 Tf 257 762 Td (PANDIYAN KN) Tj ET
+BT /F2 10.5 Tf 180 746 Td (Cloud Engineer | Network Engineer | AWS | DevOps) Tj ET
+BT /F1 9.2 Tf 173 733 Td (Chennai, Tamil Nadu | 9791446949 | pandiyank2004@gmail.com) Tj ET
+BT /F2 10.5 Tf 48 713 Td (PROFESSIONAL SUMMARY) Tj ET
+0.75 w 48 709 m 564 709 l S
+BT /F1 9.2 Tf 48 696 Td (Cloud and DevOps Engineer Intern with 6 months of hands-on experience from an internship and two projects in cloud) Tj ET
+BT /F1 9.2 Tf 48 684 Td (infrastructure, automation, security, and monitoring. Learned CCNA, Python, Linux, AWS, and DevOps. Computer Science) Tj ET
+BT /F1 9.2 Tf 48 672 Td (graduate seeking an entry-level position in cloud engineering, DevOps, or cloud support; available to join immediately.) Tj ET
+BT /F2 10.5 Tf 48 654 Td (TECHNICAL SKILLS) Tj ET
+0.75 w 48 650 m 564 650 l S
+BT /F1 8.9 Tf 48 637 Td (Cloud \(AWS\): EC2, IAM, S3, VPC, Subnets, Security Groups) Tj ET
+BT /F1 8.9 Tf 48 625 Td (DevOps & CI/CD: Git, GitHub, Docker, Kubernetes, Terraform, Jenkins, CI/CD) Tj ET
+BT /F1 8.9 Tf 48 613 Td (Linux & Scripting: File and directory management, Permissions, Process Management, Package Management, SSH, Shell) Tj ET
+BT /F1 8.9 Tf 48 601 Td (Scripting Basics, Python \(Data Types, Operators, Conditional Statements, Loops, Functions, Collections, OOP, File Handling\)) Tj ET
+BT /F1 8.9 Tf 48 589 Td (Networking: CCNA Fundamentals, TCP/IP, IPv4 Subnetting, DNS, DHCP, NAT, VLAN, Trunking, Inter-VLAN Routing, Static Routing,) Tj ET
+BT /F1 8.9 Tf 48 577 Td (OSPF, ACL) Tj ET
+BT /F1 8.9 Tf 48 565 Td (Tools: AWS Management Console, Cisco Packet Tracer, VS Code) Tj ET
+BT /F2 10.5 Tf 48 541 Td (PROFESSIONAL EXPERIENCE) Tj ET
+0.75 w 48 537 m 564 537 l S
+BT /F2 9.5 Tf 48 524 Td (Cloud Engineer Intern - BDreamz Global Solution Private Limited, Chennai) Tj ET
+BT /F2 9 Tf 486 524 Td (Jul 2026 - Present) Tj ET
+BT /F1 9 Tf 56 511 Td (- Supported AWS resource setup and configuration, including EC2, S3, IAM, and VPC.) Tj ET
+BT /F1 9 Tf 56 499 Td (- Assisted with DevOps tasks using Git/GitHub, Docker, and Jenkins.) Tj ET
+BT /F1 9 Tf 56 487 Td (- Performed Linux tasks and applied CCNA networking and Python scripting to cloud tasks.) Tj ET
+BT /F2 10.5 Tf 48 471 Td (PROJECTS) Tj ET
+0.75 w 48 467 m 564 467 l S
+BT /F2 9.5 Tf 48 454 Td (AWS Linux Server Monitoring and Automated Alert System) Tj ET
+BT /F2 9 Tf 484 454 Td (Jul 2026 - Aug 2026) Tj ET
+BT /F2 8.8 Tf 48 442 Td (Tools: Python, Linux, AWS, Git, GitHub, psutil, Logging) Tj ET
+BT /F1 8.9 Tf 48 430 Td (Description: Developed a server monitoring application to monitor system health metrics such as CPU, memory, disk, and) Tj ET
+BT /F1 8.9 Tf 48 419 Td (network usage, with configurable thresholds and logging.) Tj ET
+BT /F1 8.8 Tf 56 407 Td (- Developed a Python-based monitoring application using psutil to collect CPU, memory, disk, and network utilization metrics.) Tj ET
+BT /F1 8.8 Tf 56 396 Td (- Implemented configurable resource thresholds to identify abnormal server conditions and generate HEALTHY/WARNING status.) Tj ET
+BT /F1 8.8 Tf 56 385 Td (- Implemented logging to maintain monitoring activity and warning information for troubleshooting and analysis.) Tj ET
+BT /F1 8.8 Tf 56 374 Td (- Used Git and GitHub for source-code management, version control, and project documentation.) Tj ET
+BT /F1 8.8 Tf 56 363 Td (- Designed the project for deployment on an AWS Linux EC2 environment with planned CloudWatch and alert integration.) Tj ET
+BT /F2 9.5 Tf 48 349 Td (Enterprise Network Design Labs) Tj ET
+BT /F2 9 Tf 486 349 Td (Oct 2026 - Present) Tj ET
+BT /F2 8.8 Tf 48 337 Td (Tools: Cisco Packet Tracer, VLAN, OSPF, ACL, DHCP, NAT) Tj ET
+BT /F1 8.9 Tf 48 325 Td (Description: Designed and simulated multi-switch, multi-router enterprise network topologies in Cisco Packet Tracer, covering) Tj ET
+BT /F1 8.9 Tf 48 314 Td (VLAN segmentation, routing, traffic control, and IP address planning.) Tj ET
+BT /F1 8.8 Tf 56 302 Td (- Configured VLANs, trunking, and inter-VLAN routing across multiple switches.) Tj ET
+BT /F1 8.8 Tf 56 291 Td (- Set up static routing and OSPF between routers, and applied ACLs to control traffic.) Tj ET
+BT /F1 8.8 Tf 56 280 Td (- Planned IPv4 addressing and subnetting, and configured DHCP and NAT.) Tj ET
+BT /F2 10.5 Tf 48 264 Td (EDUCATION) Tj ET
+0.75 w 48 260 m 564 260 l S
+BT /F2 9.3 Tf 48 247 Td (B.E. in Computer Science Engineering) Tj ET
+BT /F2 9 Tf 520 247 Td (May 2026) Tj ET
+BT /F1 8.9 Tf 48 236 Td (National Engineering College, Anna University, Kovilpatti, Tamil Nadu | CGPA: 6.34) Tj ET
+BT /F1 8.9 Tf 48 223 Td (Class XII \(HSC\) | Oxford Matriculation Higher Secondary School, Sivaganga | 64.0%) Tj ET
+BT /F2 8.9 Tf 520 223 Td (May 2022) Tj ET
+BT /F1 8.9 Tf 48 211 Td (Class X \(SSLC\) | Oxford Matriculation Higher Secondary School, Sivaganga | 60.0%) Tj ET
+BT /F2 8.9 Tf 520 211 Td (May 2020) Tj ET
+BT /F2 10.5 Tf 48 195 Td (CERTIFICATIONS) Tj ET
+0.75 w 48 191 m 564 191 l S
+BT /F1 9.1 Tf 48 178 Td (Cloud Computing \(AWS, DevOps, Linux, Python, CCNA\) - Besant Technologies) Tj ET
+BT /F2 9 Tf 520 178 Td (May 2026) Tj ET
+BT /F2 10.5 Tf 48 162 Td (LANGUAGES) Tj ET
+0.75 w 48 158 m 564 158 l S
+BT /F1 9.1 Tf 48 145 Td (English | Tamil) Tj ET
+endstream endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000000321 00000 n 
+0000000396 00000 n 
+trailer << /Size 7 /Root 1 0 R >>
+startxref
+5649
+%%EOF
